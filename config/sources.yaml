@@ -1,0 +1,193 @@
+sources:
+  # ─────────────────────────────────────────────
+  # RSS SOURCES
+  # ─────────────────────────────────────────────
+
+  - source_name: "arXiv cs.AI"
+    source_type: rss
+    url: "https://rss.arxiv.org/rss/cs.AI"
+    default_category: "AI Models / LLMs"
+    enabled: true
+    extraction_hint: null
+
+  - source_name: "arXiv cs.LG"
+    source_type: rss
+    url: "https://rss.arxiv.org/rss/cs.LG"
+    default_category: "AI Models / LLMs"
+    enabled: true
+    extraction_hint: null
+
+  - source_name: "Hugging Face Blog"
+    source_type: rss
+    url: "https://huggingface.co/blog/feed.xml"
+    default_category: "Open Source AI"
+    enabled: true
+    extraction_hint: null
+
+  - source_name: "LangChain Blog"
+    source_type: rss
+    url: "https://blog.langchain.com/rss/"
+    default_category: "AI Agents / Chatbots"
+    enabled: true
+    extraction_hint: null
+
+  - source_name: "Weaviate Blog"
+    source_type: rss
+    url: "https://weaviate.io/blog/rss.xml"
+    default_category: "RAG / Infrastructure"
+    enabled: true
+    extraction_hint: null
+
+  - source_name: "TechCrunch AI"
+    source_type: rss
+    url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+    default_category: "AI Industry News"
+    enabled: true
+    extraction_hint: null
+
+  - source_name: "VentureBeat AI"
+    source_type: rss
+    url: "https://venturebeat.com/category/ai/feed"
+    default_category: "AI Industry News"
+    enabled: true
+    extraction_hint: null
+
+  - source_name: "The Decoder"
+    source_type: rss
+    url: "https://the-decoder.com/feed/"
+    default_category: "AI Models / LLMs"
+    enabled: true
+    extraction_hint: null
+
+  # ─────────────────────────────────────────────
+  # WEBPAGE SOURCES  (SmartScraperGraph + Mistral)
+  # ─────────────────────────────────────────────
+
+  - source_name: "OpenAI News"
+    source_type: webpage
+    url: "https://openai.com/news"
+    default_category: "AI Models / LLMs"
+    enabled: true
+    extraction_hint: >
+      Extract the latest news articles and product announcements from OpenAI.
+      Focus on model releases, product updates, safety announcements, and research highlights.
+      Ignore navigation, footer, and promotional banners.
+      Return: title, date (if visible), and a short content summary per item.
+
+  - source_name: "Meta AI Blog"
+    source_type: webpage
+    url: "https://ai.meta.com/blog/"
+    default_category: "AI Models / LLMs"
+    enabled: true
+    extraction_hint: >
+      Extract the most recent blog post titles and summaries from Meta AI.
+      Focus on research papers, model releases, and product announcements.
+      Skip generic marketing text, navigation, and footer content.
+      Return: title, date (if visible), and a short content summary per item.
+
+  - source_name: "Runway Blog"
+    source_type: webpage
+    url: "https://runwayml.com/blog"
+    default_category: "Video Generation"
+    enabled: true
+    extraction_hint: >
+      Extract the latest announcements and blog posts from Runway.
+      Focus on new AI video generation features, model releases, and partnerships.
+      Ignore job postings, navigation, and footer content.
+      Return: title, date (if visible), and a short content summary per item.
+
+  - source_name: "LlamaIndex Blog"
+    source_type: webpage
+    url: "https://www.llamaindex.ai/blog"
+    default_category: "RAG / Infrastructure"
+    enabled: true
+    extraction_hint: >
+      Extract the latest blog posts and announcements from LlamaIndex.
+      Focus on new features, integrations, research, and infrastructure updates.
+      Ignore navigation, footer, and boilerplate content.
+      Return: title, date (if visible), and a short content summary per item.
+
+  - source_name: "Pinecone Blog"
+    source_type: webpage
+    url: "https://www.pinecone.io/learn/"
+    default_category: "RAG / Infrastructure"
+    enabled: true
+    extraction_hint: >
+      Extract the latest articles and announcements from Pinecone.
+      Focus on vector database updates, retrieval techniques, and product news.
+      Ignore navigation, sidebar, and footer content.
+      Return: title, date (if visible), and a short content summary per item.
+
+  - source_name: "Stability AI News"
+    source_type: webpage
+    url: "https://stability.ai/news"
+    default_category: "Image Generation"
+    enabled: true
+    extraction_hint: >
+      Extract the latest news items and announcements from Stability AI.
+      Focus on new image generation models, partnerships, and product updates.
+      Ignore navigation, footer, and generic promotional content.
+      Return: title, date (if visible), and a short content summary per item.
+
+  - source_name: "Anthropic News"
+    source_type: webpage
+    url: "https://www.anthropic.com/news"
+    default_category: "AI Models / LLMs"
+    enabled: true
+    extraction_hint: >
+      Extract the latest news articles and announcements from Anthropic.
+      Focus on Claude model releases, research updates, safety publications, and API features.
+      Ignore standard navigation and footer.
+      Return: title, date (if visible), and a short content summary per item.
+
+  - source_name: "Google DeepMind Blog"
+    source_type: webpage
+    url: "https://deepmind.google/discover/blog/"
+    default_category: "AI Models / LLMs"
+    enabled: true
+    extraction_hint: >
+      Extract the latest blog posts and announcements from Google DeepMind.
+      Focus on massive papers, model updates like Gemini, and foundational AI research.
+      Ignore site navigation, footers, and generic promotions.
+      Return: title, date (if visible), and a short content summary per item.
+
+  - source_name: "Microsoft Research Blog"
+    source_type: webpage
+    url: "https://www.microsoft.com/en-us/research/blog/"
+    default_category: "AI Models / LLMs"
+    enabled: true
+    extraction_hint: >
+      Extract the latest articles and publications from the Microsoft Research Blog.
+      Focus on foundational AI work, AI algorithms, model training, and new initiatives.
+      Ignore navigation, sidebars, and disclaimers.
+      Return: title, date (if visible), and a short content summary per item.
+
+  - source_name: "Cohere Blog"
+    source_type: webpage
+    url: "https://cohere.com/blog"
+    default_category: "AI Models / LLMs"
+    enabled: true
+    extraction_hint: >
+      Extract the latest announcements and articles from the Cohere Blog.
+      Focus on newly released models like Command, prompt engineering, and enterprise AI.
+      Ignore generic marketing boilerplate, navigation, and footers.
+      Return: title, date (if visible), and a short content summary per item.
+
+  - source_name: "Mistral AI Blog"
+    source_type: webpage
+    url: "https://mistral.ai/news/"
+    default_category: "AI Models / LLMs"
+    enabled: true
+    extraction_hint: >
+      Extract the latest news and announcements from Mistral AI.
+      Focus on new open-source or commercial model weights, API capabilities, and partnerships.
+      Ignore navigation and generic promotional material.
+      Return: title, date (if visible), and a short content summary per item.
+
+settings:
+  max_items_per_source: 10
+  days_lookback: 4
+  min_score_for_brief: 5
+  top_n_for_brief: 10
+  request_delay_seconds: 2
+  request_timeout_seconds: 30
