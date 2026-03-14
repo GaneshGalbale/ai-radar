@@ -2,6 +2,8 @@
 
 **A production-style Python pipeline that collects high-signal AI updates and generates a ready brief twice a week.**
 
+[📺 Watch the Demo Video](https://drive.google.com/file/d/1I8C7AnMUiGxkN8jf84BPMtkO24odVGk6/view?usp=sharing)
+
 AI Radar monitors the AI ecosystem across 8 categories, deduplicates and scores every update, then uses an LLM to synthesize only the most relevant items into a clean, opinionated brief — readable in under 5 minutes.
 
 ---
